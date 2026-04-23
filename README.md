@@ -32,41 +32,6 @@ Un jeu de labyrinthe généré aléatoirement créé avec **React**, **TypeScrip
 - **Canvas API** - Rendu graphique
 - **CSS 3** - Styles modernes avec gradients et animations
 
-## 📦 Installation
-
-```bash
-# Clonez le repository
-git clone <repository-url>
-
-# Naviguez dans le dossier
-cd maze-web
-
-# Installez les dépendances
-npm install
-
-# Lancez le serveur de développement
-npm run dev
-```
-
-Le jeu s'ouvrira automatiquement sur `http://localhost:5173`
-
-## 🏗️ Build pour Production
-
-```bash
-npm run build
-```
-
-Les fichiers seront dans le dossier `dist/`
-
-## 🌐 Déploiement Vercel
-
-1. Push votre code sur GitHub
-2. Connectez-vous à [Vercel](https://vercel.com)
-3. Importez le repository
-4. Vercel détecte automatiquement la configuration Vite
-5. Cliquez sur "Deploy"
-
-Votre jeu sera accessible en ligne!
 
 ## 📊 Algorithme du Labyrinthe
 
@@ -94,21 +59,6 @@ maze-web/
 └── package.json            # Dépendances
 ```
 
-## 🎨 Personnalisation
-
-### Modifier le nombre de niveaux
-Dans `src/components/MazeGame.tsx`, changez `totalLevels`:
-```typescript
-totalLevels: 5 // Augmentez à 5 niveaux
-```
-
-### Changer la couleur du joueur
-Cherchez `ctx.fillStyle = '#FF0000'` et modifiez la couleur HEX
-
-### Ajuster la difficulté
-- Augmentez `gridWidth` et `gridHeight` pour des labyrinthes plus grands
-- Modifiez la `speed` du joueur
-
 ## 🐛 Problèmes connus
 
 - Sur mobile, le tactile n'est pas encore supporté (clavier virtuel recommandé)
@@ -118,9 +68,6 @@ Cherchez `ctx.fillStyle = '#FF0000'` et modifiez la couleur HEX
 
 Les contributions sont bienvenues! N'hésitez pas à créer une issue ou un pull request.
 
-## 📝 Licence
-
-Ce projet est sous licence MIT - libre d'utilisation!
 
 ## 👨‍💻 Auteur
 
