@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState, useCallback } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import './MazeGame.css'
 
 interface GameState {
@@ -483,9 +483,9 @@ const MazeGame: React.FC = () => {
       const rect = canvasRef.current?.getBoundingClientRect()
       if (!rect) return
 
-      const x = e.clientX - rect.left
       const y = e.clientY - rect.top
-      const width = canvasRef.current?.width || 1200
+
+
 
       // Boutons à environ y=250 et y=330
       if (y > 220 && y < 320) {
